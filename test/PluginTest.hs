@@ -8,6 +8,8 @@
 {-# LANGUAGE OverloadedRecordDot #-}
 module Main where
 import GHC.Generics
+import qualified GHC.Records
+import GHC.Records.Extra
 import Test.Tasty
 import Test.Tasty.HUnit
 import qualified Unused

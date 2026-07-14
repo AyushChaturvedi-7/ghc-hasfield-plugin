@@ -8,5 +8,7 @@
 module Unused where
 
 import Test.Tasty
+import qualified GHC.Records
+import GHC.Records.Extra
 
 unusedTests = testGroup "unused" []
